@@ -1,0 +1,93 @@
+# ============================================================
+# Python / Environment
+# ============================================================
+
+__pycache__/
+_pycache__/
+venv/
+.venv/
+*.env
+*.cache
+*.pytest_cache
+
+
+# ============================================================
+# IDE
+# ============================================================
+
+.vscode/
+
+
+# ============================================================
+# Runtime / Logs / Temporary files
+# ============================================================
+
+logs/
+temp/
+*.log
+
+logger/logs/
+logger/loki/data/
+logger/loki/certs/
+logger/promtail/certs/
+logger/promtail/positions/
+backend/logger/promtail/positions/positions.yaml
+
+
+# ============================================================
+# Secrets / Local environment files
+# ============================================================
+
+*.key
+*.pem
+*.rabbitenv
+*.csr
+
+# ============================================================
+# Backups / Database dumps
+# ============================================================
+
+backup/*
+
+!backup/**/*.sh
+!backup/postgres/*.sh
+!backup/*.sh
+
+*.dump
+*.sql.gz
+backup_*.sql.gz
+
+
+# ============================================================
+# RabbitMQ runtime data
+# ============================================================
+
+mnesia/
+
+
+# ============================================================
+# Monitoring / Certificates
+# ============================================================
+
+grafana/certs/
+prometheus/certs
+
+certbot/
+letsencrypt/
+etc/letsencrypt/
+var/lib/letsencrypt/
+var/log/letsencrypt/
+
+
+# ============================================================
+# Miscellaneous
+# ============================================================
+
+*.exe
+*.dtmp
+*.bkp
+
+companies_full_v2.csv
+
+docker-compose.local.yaml
+local_test.compose.yaml
