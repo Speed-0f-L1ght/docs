@@ -1,0 +1,44 @@
+# Python кеш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+.venv/
+venv/
+ENV/
+
+# Логи
+*.log
+logs/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Тесты и локальные артефакты
+tests/
+test/
+*.pytest_cache/
+.pytest_cache/
+
+# Docker / local compose overrides
+docker-compose.override.yml
+
+# env файлы (ОЧЕНЬ ВАЖНО)
+.env
+.env.*
+
+# OS мусор
+.DS_Store
+Thumbs.db
+
+
+# локальные билды
+build/
+dist/

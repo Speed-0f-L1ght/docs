@@ -1,0 +1,26 @@
+services:
+  rabbitmq-test:
+    image: rabbitmq:4.2.9-management
+    container_name: gideone-vk-rabbitmq-test
+
+    environment:
+      RABBITMQ_DEFAULT_USER: test
+      RABBITMQ_DEFAULT_PASS: test
+
+    ports:
+      - "5673:5672"
+      - "15673:15672"
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "rabbitmq-diagnostics",
+          "-q",
+          "ping"
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+    restart: "no"
