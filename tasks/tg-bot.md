@@ -6,7 +6,7 @@
 
 ## Репозиторий
 
-[Рабочее окружение](https://github.com/Faso-main/gideone-tg-bot)
+[Рабочее окружение](https://github.com/Speed-0f-L1ght/gideone-tg-bot)
 
 ## Стандарты
 
